@@ -4,7 +4,6 @@
 - 💼 **Estagiária em Análise de Sistemas & Desenvolvedora Full-Stack** 
 - 🎓 **Graduanda em** **Sistemas de Informação**  **(IFMG - Campos Ouro Branco)**
 - 🚀 **Atuação:** Desenvolvendo soluções de alta performance e impacto direto no cenário corporativo.
-- 
 ---
 
 ### 💻 Stacks 
