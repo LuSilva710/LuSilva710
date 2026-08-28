@@ -1,7 +1,7 @@
 # Olá 👋
 
 ### 💻 Um pouco sobre mim:
-- 💼 **Estagiária em Análise de Sistemas & Desenvolvedora Full-Stack** 
+- 💼 **Estagiária em Análise de Sistemas** 
 - 🎓 **Graduanda em** **Sistemas de Informação**  **(IFMG - Campos Ouro Branco)**
 - 🚀 **Atuação:** Desenvolvendo soluções de alta performance e impacto direto no cenário corporativo.
 ---
